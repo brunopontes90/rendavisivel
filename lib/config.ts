@@ -4,13 +4,13 @@ export const CHECKOUT_URL = "https://pay.kiwify.com.br/IVsN7qE";
 export const PIXEL_ID = "1719817905110207"; // existing pixel (keeps historical data)
 
 export const PRICE = {
-  full: 197,
-  fullLabel: "R$ 197",
-  installments: "12x de R$ 20,37", // confirm the exact installment value in the Kiwify checkout
+  full: 47,
+  fullLabel: "R$ 47",
+  installments: "11x de R$ 5,22", // matches the Kiwify checkout (max 11x)
 };
 
 export const UPSELL = {
-  price: "R$ 97",
+  price: "R$ 37",
   kiwifyId: "aNnhUaH", // from the Kiwify one-click upsell embed code
 };
 
