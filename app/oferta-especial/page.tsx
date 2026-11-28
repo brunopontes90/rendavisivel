@@ -61,7 +61,7 @@ export default function OfertaEspecial() {
               type="button"
               className="block w-full rounded-xl bg-[#FF7A1A] py-4 text-base font-bold text-white shadow-lg shadow-orange-500/30 transition active:scale-95"
             >
-              SIM, QUERO O PRO POR R$ 97 →
+              SIM, QUERO O PRO POR R$ 37 →
             </button>
             <div
               id={`kiwify-upsell-cancel-trigger-${id}`}
