@@ -34,7 +34,7 @@ export default function Stack() {
           <div className="mt-5">
             <CtaButton id="cta-stack">COMEÇAR MEU PROTOCOLO AGORA →</CtaButton>
           </div>
-          <p className="mt-3 text-xs text-slate-400">Acesso imediato por e-mail · Pix ou cartão em até 12x</p>
+          <p className="mt-3 text-xs text-slate-400">Acesso imediato por e-mail · Pix ou cartão em até 11x</p>
         </div>
       </div>
     </section>
